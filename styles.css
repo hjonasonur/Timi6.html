@@ -1,0 +1,70 @@
+.header-div {
+  background-color: aqua;
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.header-div-2 {
+  background-color: pink;
+  width: 100%;
+}
+
+.header-div-2 p {
+  margin: 0px;
+}
+
+header {
+  display: flex;
+  flex-direction: column;
+  height: min-content;
+}
+
+/* ----Ctrl / K / C --- til að kalla fram glugga til að skrifa svona athugasemdir */
+
+.p-2 {
+  display: flex;
+  align-self: flex-start;
+  width: 50%;
+}
+
+.box {
+  display: flex;
+  padding: 20px;
+  background-color: darksalmon;
+  width: 50px;
+  margin: 10px;
+}
+
+/* Fyrstu boxin */
+
+.box-container {
+  background-color: azure;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  align-content: space-between;
+  justify-content: space-evenly;
+}
+
+.box1 {
+  background-color: yellow;
+}
+
+.box2 {
+  background-color: green;
+}
+
+.box3 {
+  background-color: blue;
+}
+
+/* Seinni boxin */
+
+.box-container-2 {
+  background-color: rgb(221, 202, 238);
+  padding: 20px;
+  height: 400px;
+  display: flex;
+  flex-wrap: wrap;
+  align-content: stretch;
+}
